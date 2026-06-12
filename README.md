@@ -36,7 +36,7 @@ MySQL Database (ids_project)
       ├──────────────────────────────────────┐
       ▼                                      ▼
 ML Models                              Power BI Dashboard
-  • Random Forest (supervised)           • 4-page interactive report
+  • Random Forest (supervised)           • 3-page interactive report
   • Isolation Forest (unsupervised)      • Live model performance metrics
   • Autoencoder (deep learning)          • Attack pattern analysis
 ```
